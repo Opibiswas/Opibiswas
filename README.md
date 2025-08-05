@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Saiyed Mohammad Hasan
 
-<!--
-**Opibiswas/Opibiswas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  
+ Competitive Programmer | Problem Solver   
+ Always learning & building cool stuff
 
-Here are some ideas to get you started:
+## 📌 Connect With Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/smh20/)
+[![Gmail](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rakibhasancse20@gmail.com)
+
+
+
+
+## 📊 My Problem Solving Stats
+
+-  Codeforces : [Rakib20](https://codeforces.com/profile/Rakib-20)
+-  LeetCode   : [Rakib_20](https://leetcode.com/u/Rakib_20/)
+-  Codechef   : [rakib_20](https://www.codechef.com/users/rakib_20)
+-  Solved     : 1200+ problems
+
+
+---
+
+## 📈 GitHub Stats
+
+![Hasan's GitHub stats](https://github-readme-stats.vercel.app/api?username=smhasan20&show_icons=true&theme=tokyonight)
+
+---
+
+
+
+---
+
+## 🧮 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=smhasan20&layout=compact&theme=tokyonight)
+
+---
+
