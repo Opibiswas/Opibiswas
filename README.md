@@ -14,7 +14,7 @@ CSE Undergraduate at University of Chittagong || Computer Vision || Aspiring for
 
 ## 📈 GitHub Stats
 
-![Hasan's GitHub stats](https://github-readme-stats.vercel.app/api?username=smhasan20&show_icons=true&theme=tokyonight)
+![Opi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Opibiswas&show_icons=true&theme=tokyonight)
 
 ---
 
@@ -24,7 +24,7 @@ CSE Undergraduate at University of Chittagong || Computer Vision || Aspiring for
 
 ## 🧮 Most Used Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=smhasan20&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Opibiswas&layout=compact&theme=tokyonight)
 
 ---
 
