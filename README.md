@@ -1,23 +1,13 @@
-# 👋 Hi, I'm Saiyed Mohammad Hasan
+# 👋 Hi, I'm OPI BISWAS
 
   
- Competitive Programmer | Problem Solver   
- Always learning & building cool stuff
+CSE Undergraduate at University of Chittagong || Computer Vision || Aspiring for an M.Sc
 
 ## 📌 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/smh20/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rakibhasancse20@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/opi-biswas-cse/))
+[![Gmail](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:opibiswas54@gmail.com)
 
-
-
-
-## 📊 My Problem Solving Stats
-
--  Codeforces : [Rakib20](https://codeforces.com/profile/Rakib-20)
--  LeetCode   : [Rakib_20](https://leetcode.com/u/Rakib_20/)
--  Codechef   : [rakib_20](https://www.codechef.com/users/rakib_20)
--  Solved     : 1200+ problems
 
 
 ---
